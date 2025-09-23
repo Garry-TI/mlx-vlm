@@ -6,6 +6,7 @@ __pycache__/
 *.py[cod]
 
 # Distribution / packaging
+weights/
 bin/
 build/
 develop-eggs/
